@@ -1,4 +1,31 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_ORG/YOUR_REPO/main/logo.png" width="120" />
+</p>
+
+# Arc
+
+Building operating systems and system software, focused on simplicity and functionality.
+
+---
+
+## Projects
+
+- **ArcOS** — A modern operating system built from the ground up  
+- **ARFS** — Arc File System  
+
+---
+
+## Philosophy
+
+Clean design.  
+Simplicity.  
+Built from first principles.
+
+---
+
+## Links
+
+- Website — https://arccorp.co.uk
 
 <!--
 
