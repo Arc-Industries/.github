@@ -10,10 +10,10 @@
     <br />
     <a href="https://github.com/Arc-Industries/ArcOS">ArcOS</a> •
     <a href="https://gist.github.com/realecliptic">Public Gists</a> •
-    <a href="">Public Assets</a> •
-    <a href="">Trademark License</a> •
-    <a href="">Collaborators & Members</a> •
-    <a href="">Contact Us</a>
+    <a href="https://github.com/Arc-Industries/.github/tree/main/public-cdn-assets">Public Assets</a> •
+    <a href="https://github.com/Arc-Industries/.github/blob/main/trademarkLicenseAgreement.md">Trademark License</a> •
+    <a href="https://github.com/Arc-Industries/.github/blob/main/collaboratorsAndMembers.md">Collaborators & Members</a> •
+    <a href="https://github.com/Arc-Industries/.github/blob/main/contactUs.md">Contact Us</a>
   </p>
 </div>
 
