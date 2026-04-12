@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 29.4.0, SVG Export Plug-In . SVG Version: 9.03 Build 0)  -->
+<svg version="1.1" baseProfile="basic" id="Layer_1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 24 24"
+	 xml:space="preserve">
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="4.9289" y1="4.9289" x2="19.0711" y2="19.0711">
+		<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.6"/>
+		<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0.3"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_1_);" cx="12" cy="12" r="10"/>
+	
+		<linearGradient id="SVGID_00000026155706354603665970000008320211809672786059_" gradientUnits="userSpaceOnUse" x1="4.9289" y1="4.9289" x2="19.0711" y2="19.0711">
+		<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.6"/>
+		<stop  offset="0.4927" style="stop-color:#FFFFFF;stop-opacity:0"/>
+		<stop  offset="0.9971" style="stop-color:#FFFFFF;stop-opacity:0.3"/>
+	</linearGradient>
+	<path style="fill:url(#SVGID_00000026155706354603665970000008320211809672786059_);" d="M12,2.5c5.238,0,9.5,4.262,9.5,9.5
+		s-4.262,9.5-9.5,9.5c-5.238,0-9.5-4.262-9.5-9.5S6.762,2.5,12,2.5 M12,2C6.477,2,2,6.477,2,12s4.477,10,10,10
+		c5.523,0,10-4.477,10-10S17.523,2,12,2L12,2z"/>
+</g>
+<linearGradient id="SVGID_00000130622099517037729360000009683196159458490290_" gradientUnits="userSpaceOnUse" x1="9.793" y1="8.793" x2="14.207" y2="13.207">
+	<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.7"/>
+	<stop  offset="0.5188" style="stop-color:#FFFFFF;stop-opacity:0.45"/>
+	<stop  offset="0.9998" style="stop-color:#FFFFFF;stop-opacity:0.55"/>
+</linearGradient>
+<path style="fill:url(#SVGID_00000130622099517037729360000009683196159458490290_);" d="M11,16c-0.256,0-0.512-0.098-0.707-0.293
+	l-3-3c-0.391-0.391-0.391-1.023,0-1.414s1.023-0.391,1.414,0L11,13.586l4.293-4.293c0.391-0.391,1.023-0.391,1.414,0
+	s0.391,1.023,0,1.414l-5,5C11.512,15.902,11.256,16,11,16z"/>
+</svg>
