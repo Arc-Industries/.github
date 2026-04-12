@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arc-Industries/.github/main/Tahoe%20Rescaled.jpg" />
+  <img src="https://raw.githubusercontent.com/Arc-Industries/.github/main/Banner.png" />
 </p>
 
 <div align="center">
