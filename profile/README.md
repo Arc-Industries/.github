@@ -2,38 +2,29 @@
   <img src="https://raw.githubusercontent.com/Arc-Industries/.github/main/Tahoe%20Rescaled.jpg" />
 </p>
 
-# Arc
+# 🛠️ Arc Corporation - Github
 
-Building operating systems and system software, focused on simplicity and functionality.
-
----
-
-## Projects
-
-- **ArcOS** — A modern operating system built from the ground up  
-- **ARFS** — Arc File System  
+Building operating systems from scratch, with security and privacy as a priority.
 
 ---
 
-## Philosophy
+## 📂 Projects
 
-Clean design.  
-Simplicity.  
-Built from first principles.
+- **ArcOS** — A modern operating system built from the ground up.
+- **ARFS** — Arc File System, a filesystem made for maximum security.
 
 ---
 
-## Links
+## 🗄️ About Us
 
-- Website — https://arccorp.co.uk
+Arc develops software from the ground up, with a focus on clean design, low-level systems, and understanding how things work at a fundamental level.
 
-<!--
+---
 
-**Here are some ideas to get you started:**
+## 🔗 Links
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- **Frontpage** — [Arc - United Kingdom](https://arccorp.co.uk)
+- **GitHub** - [GitHub - Arc Industries](https://github.com/Arc-Industries)
+
+> [!IMPORTANT]  
+> The Arc Frontpage website is currently under construction, we have limited the ability for users to view the website at this time.
