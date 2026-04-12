@@ -2,9 +2,20 @@
   <img src="https://raw.githubusercontent.com/Arc-Industries/.github/main/Tahoe%20Rescaled.jpg" />
 </p>
 
-# 🛠️ Arc Corporation - Github
+<div align="center">
+  <h1 align="center">🛠️ Arc Corporation - GitHub</h1>
 
-Building operating systems from scratch, with security and privacy as a priority.
+  <p align="center">
+    Building operating systems from scratch, with security and privacy as a priority.
+    <br />
+    <a href="https://github.com/Arc-Industries/ArcOS">ArcOS</a> •
+    <a href="https://gist.github.com/realecliptic">Public Gists</a> •
+    <a href="">Public Assets</a> •
+    <a href="">Trademark License</a> •
+    <a href="">Collaborators & Members</a> •
+    <a href="">Contact Us</a>
+  </p>
+</div>
 
 ---
 
