@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arc-Industries/.github/main/Banner.png" alt="Arc Corporation" width="100%" />
+  <img src="https://raw.githubusercontent.com/Arc-Industries/.github/main/Banner2.png" alt="Arc Corporation" width="100%" />
 </p>
 
 <h1 align="center">Arc Corporation</h1>
