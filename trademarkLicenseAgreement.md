@@ -79,7 +79,7 @@ If you redistribute ArcOS or a modified version:
 
 For permission to use Arc trademarks, branding, or visual assets, contact:
 
-legalsupport@arccorp.co.uk
+legal@madebyarc.dev
 
 Requests may include:
 - Use of branding in derivative works  
