@@ -8,7 +8,7 @@ If you need to get in touch with Arc, use the information below.
 
 For general questions, support, or project-related enquiries:
 
-support@arccorp.co.uk
+support@madebyarc.dev
 
 ---
 
@@ -24,11 +24,11 @@ SECURITY.md
 
 For questions regarding licensing, trademarks, or permissions:
 
-support@arccorp.co.uk
+support@madebyarc.dev
 
 For legal enquires or support:
 
-legalsupport@arccorp.co.uk
+legal@madebyarc.dev
 
 ---
 
